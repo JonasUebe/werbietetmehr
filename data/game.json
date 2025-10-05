@@ -1,0 +1,1136 @@
+{
+  "currentQuestionId": "q4",
+  "teams": [
+    {
+      "id": "t1",
+      "name": "Team ",
+      "color": "#ff0000",
+      "score": 0
+    },
+    {
+      "id": "t2",
+      "name": "Team ",
+      "color": "#0000ff",
+      "score": 0
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Umsatzstärkste Unternehmen in Deutschland",
+      "answers": [
+        {
+          "id": "a1",
+          "text": "Volkswagen",
+          "detail": "322,3 Mrd. €",
+          "revealed": false
+        },
+        {
+          "id": "a2",
+          "text": "Schwarz-Gruppe (Lidl, Kaufland)",
+          "detail": "167,2 Mrd. €",
+          "revealed": false
+        },
+        {
+          "id": "a3",
+          "text": "BMW Group",
+          "detail": "155,5 Mrd. €",
+          "revealed": false
+        },
+        {
+          "id": "a4",
+          "text": "Mercedes-Benz Group",
+          "detail": "153,2 Mrd. €",
+          "revealed": false
+        },
+        {
+          "id": "a5",
+          "text": "Allianz",
+          "detail": "152,7 Mrd. €",
+          "revealed": false
+        },
+        {
+          "id": "a6",
+          "text": "Deutsche Telekom",
+          "detail": "112 Mrd. €",
+          "revealed": false
+        },
+        {
+          "id": "a7",
+          "text": "Robert Bosch",
+          "detail": "91,6 Mrd. €",
+          "revealed": false
+        },
+        {
+          "id": "a8",
+          "text": "Aldi (Nord und Süd)",
+          "detail": "geschätzt 120+ Mrd. €",
+          "revealed": false
+        },
+        {
+          "id": "a9",
+          "text": "Siemens",
+          "detail": "77,8 Mrd. €",
+          "revealed": false
+        },
+        {
+          "id": "a10",
+          "text": "E.ON",
+          "detail": "77,4 Mrd. €",
+          "revealed": false
+        },
+        {
+          "id": "a11",
+          "text": "Deutsche Post DHL",
+          "detail": "66,8 Mrd. €",
+          "revealed": false
+        },
+        {
+          "id": "a12",
+          "text": "BASF",
+          "detail": "68,9 Mrd. €",
+          "revealed": false
+        },
+        {
+          "id": "a13",
+          "text": "Rewe Group",
+          "detail": "92,3 Mrd. €",
+          "revealed": false
+        },
+        {
+          "id": "a14",
+          "text": "Edeka",
+          "detail": "76,3 Mrd. €",
+          "revealed": false
+        },
+        {
+          "id": "a15",
+          "text": "Bayer",
+          "detail": "47,6 Mrd. €",
+          "revealed": false
+        },
+        {
+          "id": "a16",
+          "text": "Deutsche Bahn",
+          "detail": "47 Mrd. €",
+          "revealed": false
+        },
+        {
+          "id": "a17",
+          "text": "SAP",
+          "detail": "31,2 Mrd. €",
+          "revealed": false
+        },
+        {
+          "id": "a18",
+          "text": "Continental",
+          "detail": "41,4 Mrd. €",
+          "revealed": false
+        },
+        {
+          "id": "a19",
+          "text": "Fresenius",
+          "detail": "43,8 Mrd. €",
+          "revealed": false
+        },
+        {
+          "id": "a20",
+          "text": "Henkel",
+          "detail": "21,5 Mrd. €",
+          "revealed": false
+        },
+        {
+          "id": "a21",
+          "text": "Daimler Truck",
+          "detail": "55,9 Mrd. €",
+          "revealed": false
+        },
+        {
+          "id": "a22",
+          "text": "Porsche",
+          "detail": "40,5 Mrd. €",
+          "revealed": false
+        },
+        {
+          "id": "a23",
+          "text": "Metro AG",
+          "detail": "30,6 Mrd. €",
+          "revealed": false
+        },
+        {
+          "id": "a24",
+          "text": "Lufthansa",
+          "detail": "35,4 Mrd. €",
+          "revealed": false
+        },
+        {
+          "id": "a25",
+          "text": "Thyssenkrupp",
+          "detail": "37,5 Mrd. €",
+          "revealed": false
+        },
+        {
+          "id": "a26",
+          "text": "Commerzbank",
+          "detail": "10,5 Mrd. € (Zins- und Provisionsüberschuss)",
+          "revealed": false
+        },
+        {
+          "id": "a27",
+          "text": "Deutsche Bank",
+          "detail": "28,9 Mrd. € (Erträge)",
+          "revealed": false
+        },
+        {
+          "id": "a28",
+          "text": "Adidas",
+          "detail": "21,4 Mrd. €",
+          "revealed": false
+        },
+        {
+          "id": "a29",
+          "text": "Infineon",
+          "detail": "16,3 Mrd. €",
+          "revealed": false
+        },
+        {
+          "id": "a30",
+          "text": "Merck",
+          "detail": "21 Mrd. €",
+          "revealed": false
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "prompt": "US-Städte mit mehr als 500.000 Einwohnern",
+      "answers": [
+        {
+          "id": "b1",
+          "text": "New York City",
+          "detail": "8,8 Mio.",
+          "revealed": false
+        },
+        {
+          "id": "b2",
+          "text": "Los Angeles",
+          "detail": "3,9 Mio.",
+          "revealed": false
+        },
+        {
+          "id": "b3",
+          "text": "Chicago",
+          "detail": "2,7 Mio.",
+          "revealed": false
+        },
+        {
+          "id": "b4",
+          "text": "Houston",
+          "detail": "2,3 Mio.",
+          "revealed": false
+        },
+        {
+          "id": "b5",
+          "text": "Phoenix",
+          "detail": "1,6 Mio.",
+          "revealed": false
+        },
+        {
+          "id": "b6",
+          "text": "Philadelphia",
+          "detail": "1,6 Mio.",
+          "revealed": false
+        },
+        {
+          "id": "b7",
+          "text": "San Antonio",
+          "detail": "1,4 Mio.",
+          "revealed": false
+        },
+        {
+          "id": "b8",
+          "text": "San Diego",
+          "detail": "1,4 Mio.",
+          "revealed": false
+        },
+        {
+          "id": "b9",
+          "text": "Dallas",
+          "detail": "1,3 Mio.",
+          "revealed": false
+        },
+        {
+          "id": "b10",
+          "text": "San Jose",
+          "detail": "1,0 Mio.",
+          "revealed": false
+        },
+        {
+          "id": "b11",
+          "text": "Austin",
+          "detail": "961.900",
+          "revealed": false
+        },
+        {
+          "id": "b12",
+          "text": "Jacksonville",
+          "detail": "949.600",
+          "revealed": false
+        },
+        {
+          "id": "b13",
+          "text": "Fort Worth",
+          "detail": "918.900",
+          "revealed": false
+        },
+        {
+          "id": "b14",
+          "text": "Columbus",
+          "detail": "905.700",
+          "revealed": false
+        },
+        {
+          "id": "b15",
+          "text": "Indianapolis",
+          "detail": "887.600",
+          "revealed": false
+        },
+        {
+          "id": "b16",
+          "text": "Charlotte",
+          "detail": "874.600",
+          "revealed": false
+        },
+        {
+          "id": "b17",
+          "text": "San Francisco",
+          "detail": "874.000",
+          "revealed": false
+        },
+        {
+          "id": "b18",
+          "text": "Seattle",
+          "detail": "737.000",
+          "revealed": false
+        },
+        {
+          "id": "b19",
+          "text": "Denver",
+          "detail": "715.500",
+          "revealed": false
+        },
+        {
+          "id": "b20",
+          "text": "Washington, D.C.",
+          "detail": "689.500",
+          "revealed": false
+        },
+        {
+          "id": "b21",
+          "text": "Nashville",
+          "detail": "689.400",
+          "revealed": false
+        },
+        {
+          "id": "b22",
+          "text": "Oklahoma City",
+          "detail": "681.100",
+          "revealed": false
+        },
+        {
+          "id": "b23",
+          "text": "El Paso",
+          "detail": "678.800",
+          "revealed": false
+        },
+        {
+          "id": "b24",
+          "text": "Boston",
+          "detail": "675.600",
+          "revealed": false
+        },
+        {
+          "id": "b25",
+          "text": "Portland",
+          "detail": "652.500",
+          "revealed": false
+        },
+        {
+          "id": "b26",
+          "text": "Las Vegas",
+          "detail": "641.900",
+          "revealed": false
+        },
+        {
+          "id": "b27",
+          "text": "Detroit",
+          "detail": "639.100",
+          "revealed": false
+        },
+        {
+          "id": "b28",
+          "text": "Memphis",
+          "detail": "633.100",
+          "revealed": false
+        },
+        {
+          "id": "b29",
+          "text": "Louisville",
+          "detail": "633.000",
+          "revealed": false
+        },
+        {
+          "id": "b30",
+          "text": "Baltimore",
+          "detail": "585.700",
+          "revealed": false
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "prompt": "Fußballvereine, die in der 1. Bundesliga gespielt haben (Punkte Ewige Tabelle)",
+      "answers": [
+        {
+          "id": "c1",
+          "text": "FC Bayern München",
+          "detail": "4164",
+          "revealed": false
+        },
+        {
+          "id": "c2",
+          "text": "Borussia Dortmund",
+          "detail": "3212",
+          "revealed": false
+        },
+        {
+          "id": "c3",
+          "text": "SV Werder Bremen",
+          "detail": "3019",
+          "revealed": false
+        },
+        {
+          "id": "c4",
+          "text": "VfB Stuttgart",
+          "detail": "2897",
+          "revealed": false
+        },
+        {
+          "id": "c5",
+          "text": "Borussia Mönchengladbach",
+          "detail": "2842",
+          "revealed": false
+        },
+        {
+          "id": "c6",
+          "text": "Hamburger SV",
+          "detail": "2733",
+          "revealed": false
+        },
+        {
+          "id": "c7",
+          "text": "1. FC Köln",
+          "detail": "2513",
+          "revealed": false
+        },
+        {
+          "id": "c8",
+          "text": "Eintracht Frankfurt",
+          "detail": "2463",
+          "revealed": false
+        },
+        {
+          "id": "c9",
+          "text": "FC Schalke 04",
+          "detail": "2433",
+          "revealed": false
+        },
+        {
+          "id": "c10",
+          "text": "Bayer 04 Leverkusen",
+          "detail": "2337",
+          "revealed": false
+        },
+        {
+          "id": "c11",
+          "text": "Hertha BSC",
+          "detail": "1901",
+          "revealed": false
+        },
+        {
+          "id": "c12",
+          "text": "1. FC Kaiserslautern",
+          "detail": "1815",
+          "revealed": false
+        },
+        {
+          "id": "c13",
+          "text": "VfL Wolfsburg",
+          "detail": "1478",
+          "revealed": false
+        },
+        {
+          "id": "c14",
+          "text": "1. FC Nürnberg",
+          "detail": "1315",
+          "revealed": false
+        },
+        {
+          "id": "c15",
+          "text": "Hannover 96",
+          "detail": "1277",
+          "revealed": false
+        },
+        {
+          "id": "c16",
+          "text": "MSV Duisburg",
+          "detail": "1153",
+          "revealed": false
+        },
+        {
+          "id": "c17",
+          "text": "Fortuna Düsseldorf",
+          "detail": "1041",
+          "revealed": false
+        },
+        {
+          "id": "c18",
+          "text": "VfL Bochum",
+          "detail": "1423",
+          "revealed": false
+        },
+        {
+          "id": "c19",
+          "text": "Karlsruher SC",
+          "detail": "1081",
+          "revealed": false
+        },
+        {
+          "id": "c20",
+          "text": "Eintracht Braunschweig",
+          "detail": "962",
+          "revealed": false
+        },
+        {
+          "id": "c21",
+          "text": "TSV 1860 München",
+          "detail": "868",
+          "revealed": false
+        },
+        {
+          "id": "c22",
+          "text": "Arminia Bielefeld",
+          "detail": "757",
+          "revealed": false
+        },
+        {
+          "id": "c23",
+          "text": "SC Freiburg",
+          "detail": "1163",
+          "revealed": false
+        },
+        {
+          "id": "c24",
+          "text": "1. FSV Mainz 05",
+          "detail": "958",
+          "revealed": false
+        },
+        {
+          "id": "c25",
+          "text": "FC Augsburg",
+          "detail": "619",
+          "revealed": false
+        },
+        {
+          "id": "c26",
+          "text": "RB Leipzig",
+          "detail": "551",
+          "revealed": false
+        },
+        {
+          "id": "c27",
+          "text": "TSG 1899 Hoffenheim",
+          "detail": "816",
+          "revealed": false
+        },
+        {
+          "id": "c28",
+          "text": "FC St. Pauli",
+          "detail": "371",
+          "revealed": false
+        },
+        {
+          "id": "c29",
+          "text": "Energie Cottbus",
+          "detail": "239",
+          "revealed": false
+        },
+        {
+          "id": "c30",
+          "text": "Hansa Rostock",
+          "detail": "477",
+          "revealed": false
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "prompt": "Größte Städte Deutschlands nach Einwohnerzahl",
+      "answers": [
+        {
+          "id": "d1",
+          "text": "Berlin",
+          "detail": "3,78 Mio.",
+          "revealed": false
+        },
+        {
+          "id": "d2",
+          "text": "Hamburg",
+          "detail": "1,91 Mio.",
+          "revealed": false
+        },
+        {
+          "id": "d3",
+          "text": "München",
+          "detail": "1,51 Mio.",
+          "revealed": true
+        },
+        {
+          "id": "d4",
+          "text": "Köln",
+          "detail": "1,09 Mio.",
+          "revealed": false
+        },
+        {
+          "id": "d5",
+          "text": "Frankfurt am Main",
+          "detail": "775.790",
+          "revealed": true
+        },
+        {
+          "id": "d6",
+          "text": "Stuttgart",
+          "detail": "633.484",
+          "revealed": false
+        },
+        {
+          "id": "d7",
+          "text": "Düsseldorf",
+          "detail": "629.047",
+          "revealed": false
+        },
+        {
+          "id": "d8",
+          "text": "Leipzig",
+          "detail": "616.093",
+          "revealed": false
+        },
+        {
+          "id": "d9",
+          "text": "Dortmund",
+          "detail": "593.317",
+          "revealed": false
+        },
+        {
+          "id": "d10",
+          "text": "Essen",
+          "detail": "584.580",
+          "revealed": false
+        },
+        {
+          "id": "d11",
+          "text": "Bremen",
+          "detail": "569.396",
+          "revealed": false
+        },
+        {
+          "id": "d12",
+          "text": "Dresden",
+          "detail": "563.311",
+          "revealed": false
+        },
+        {
+          "id": "d13",
+          "text": "Hannover",
+          "detail": "545.045",
+          "revealed": false
+        },
+        {
+          "id": "d14",
+          "text": "Nürnberg",
+          "detail": "523.026",
+          "revealed": false
+        },
+        {
+          "id": "d15",
+          "text": "Duisburg",
+          "detail": "502.211",
+          "revealed": false
+        },
+        {
+          "id": "d16",
+          "text": "Bochum",
+          "detail": "365.742",
+          "revealed": false
+        },
+        {
+          "id": "d17",
+          "text": "Wuppertal",
+          "detail": "358.876",
+          "revealed": false
+        },
+        {
+          "id": "d18",
+          "text": "Bielefeld",
+          "detail": "338.332",
+          "revealed": false
+        },
+        {
+          "id": "d19",
+          "text": "Bonn",
+          "detail": "336.465",
+          "revealed": false
+        },
+        {
+          "id": "d20",
+          "text": "Münster",
+          "detail": "320.946",
+          "revealed": false
+        },
+        {
+          "id": "d21",
+          "text": "Karlsruhe",
+          "detail": "308.436",
+          "revealed": false
+        },
+        {
+          "id": "d22",
+          "text": "Mannheim",
+          "detail": "315.554",
+          "revealed": false
+        },
+        {
+          "id": "d23",
+          "text": "Augsburg",
+          "detail": "301.033",
+          "revealed": false
+        },
+        {
+          "id": "d24",
+          "text": "Wiesbaden",
+          "detail": "283.083",
+          "revealed": false
+        },
+        {
+          "id": "d25",
+          "text": "Gelsenkirchen",
+          "detail": "263.000",
+          "revealed": false
+        },
+        {
+          "id": "d26",
+          "text": "Mönchengladbach",
+          "detail": "262.180",
+          "revealed": false
+        },
+        {
+          "id": "d27",
+          "text": "Braunschweig",
+          "detail": "251.804",
+          "revealed": false
+        },
+        {
+          "id": "d28",
+          "text": "Kiel",
+          "detail": "247.717",
+          "revealed": false
+        },
+        {
+          "id": "d29",
+          "text": "Aachen",
+          "detail": "252.136",
+          "revealed": false
+        },
+        {
+          "id": "d30",
+          "text": "Chemnitz",
+          "detail": "248.563",
+          "revealed": false
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "prompt": "Erfolgreichste Filme nach Einspielergebnis",
+      "answers": [
+        {
+          "id": "e1",
+          "text": "Avatar",
+          "detail": "2,92 Mrd. $",
+          "revealed": false
+        },
+        {
+          "id": "e2",
+          "text": "Avengers: Endgame",
+          "detail": "2,80 Mrd. $",
+          "revealed": false
+        },
+        {
+          "id": "e3",
+          "text": "Avatar: The Way of Water",
+          "detail": "2,32 Mrd. $",
+          "revealed": false
+        },
+        {
+          "id": "e4",
+          "text": "Titanic",
+          "detail": "2,26 Mrd. $",
+          "revealed": false
+        },
+        {
+          "id": "e5",
+          "text": "Star Wars: Das Erwachen der Macht",
+          "detail": "2,07 Mrd. $",
+          "revealed": false
+        },
+        {
+          "id": "e6",
+          "text": "Avengers: Infinity War",
+          "detail": "2,05 Mrd. $",
+          "revealed": false
+        },
+        {
+          "id": "e7",
+          "text": "Spider-Man: No Way Home",
+          "detail": "1,92 Mrd. $",
+          "revealed": false
+        },
+        {
+          "id": "e8",
+          "text": "Jurassic World",
+          "detail": "1,67 Mrd. $",
+          "revealed": false
+        },
+        {
+          "id": "e9",
+          "text": "Der König der Löwen (2019)",
+          "detail": "1,66 Mrd. $",
+          "revealed": false
+        },
+        {
+          "id": "e10",
+          "text": "The Avengers",
+          "detail": "1,52 Mrd. $",
+          "revealed": false
+        },
+        {
+          "id": "e11",
+          "text": "Fast & Furious 7",
+          "detail": "1,51 Mrd. $",
+          "revealed": false
+        },
+        {
+          "id": "e12",
+          "text": "Top Gun: Maverick",
+          "detail": "1,49 Mrd. $",
+          "revealed": false
+        },
+        {
+          "id": "e13",
+          "text": "Die Eiskönigin 2",
+          "detail": "1,45 Mrd. $",
+          "revealed": false
+        },
+        {
+          "id": "e14",
+          "text": "Barbie",
+          "detail": "1,44 Mrd. $",
+          "revealed": false
+        },
+        {
+          "id": "e15",
+          "text": "Die Eiskönigin",
+          "detail": "1,33 Mrd. $",
+          "revealed": false
+        },
+        {
+          "id": "e16",
+          "text": "Jurassic World: Das gefallene Königreich",
+          "detail": "1,31 Mrd. $",
+          "revealed": false
+        },
+        {
+          "id": "e17",
+          "text": "Harry Potter und die Heiligtümer des Todes – Teil 2",
+          "detail": "1,34 Mrd. $",
+          "revealed": false
+        },
+        {
+          "id": "e18",
+          "text": "Black Panther",
+          "detail": "1,34 Mrd. $",
+          "revealed": false
+        },
+        {
+          "id": "e19",
+          "text": "Star Wars: Die letzten Jedi",
+          "detail": "1,33 Mrd. $",
+          "revealed": false
+        },
+        {
+          "id": "e20",
+          "text": "The Super Mario Bros. Movie",
+          "detail": "1,36 Mrd. $",
+          "revealed": false
+        },
+        {
+          "id": "e21",
+          "text": "Iron Man 3",
+          "detail": "1,21 Mrd. $",
+          "revealed": false
+        },
+        {
+          "id": "e22",
+          "text": "The Fate of the Furious",
+          "detail": "1,23 Mrd. $",
+          "revealed": false
+        },
+        {
+          "id": "e23",
+          "text": "Die Unglaublichen 2",
+          "detail": "1,24 Mrd. $",
+          "revealed": false
+        },
+        {
+          "id": "e24",
+          "text": "Minions",
+          "detail": "1,16 Mrd. $",
+          "revealed": false
+        },
+        {
+          "id": "e25",
+          "text": "Aquaman",
+          "detail": "1,15 Mrd. $",
+          "revealed": false
+        },
+        {
+          "id": "e26",
+          "text": "Captain America: Civil War",
+          "detail": "1,15 Mrd. $",
+          "revealed": false
+        },
+        {
+          "id": "e27",
+          "text": "Transformers 3",
+          "detail": "1,12 Mrd. $",
+          "revealed": false
+        },
+        {
+          "id": "e28",
+          "text": "The Dark Knight Rises",
+          "detail": "1,08 Mrd. $",
+          "revealed": false
+        },
+        {
+          "id": "e29",
+          "text": "Skyfall",
+          "detail": "1,14 Mrd. $",
+          "revealed": false
+        },
+        {
+          "id": "e30",
+          "text": "Toy Story 3",
+          "detail": "1,06 Mrd. $",
+          "revealed": false
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "prompt": "Höchste Bauwerke der Welt",
+      "answers": [
+        {
+          "id": "f1",
+          "text": "Burj Khalifa",
+          "detail": "828 m",
+          "revealed": false
+        },
+        {
+          "id": "f2",
+          "text": "Merdeka 118",
+          "detail": "679 m",
+          "revealed": false
+        },
+        {
+          "id": "f3",
+          "text": "Shanghai Tower",
+          "detail": "632 m",
+          "revealed": false
+        },
+        {
+          "id": "f4",
+          "text": "Makkah Royal Clock Tower",
+          "detail": "601 m",
+          "revealed": false
+        },
+        {
+          "id": "f5",
+          "text": "Ping An Finance Center",
+          "detail": "599 m",
+          "revealed": false
+        },
+        {
+          "id": "f6",
+          "text": "Lotte World Tower",
+          "detail": "555 m",
+          "revealed": false
+        },
+        {
+          "id": "f7",
+          "text": "One World Trade Center",
+          "detail": "541 m",
+          "revealed": false
+        },
+        {
+          "id": "f8",
+          "text": "Guangzhou CTF Finance Centre",
+          "detail": "530 m",
+          "revealed": false
+        },
+        {
+          "id": "f9",
+          "text": "Tianjin CTF Finance Centre",
+          "detail": "530 m",
+          "revealed": false
+        },
+        {
+          "id": "f10",
+          "text": "CITIC Tower",
+          "detail": "528 m",
+          "revealed": false
+        },
+        {
+          "id": "f11",
+          "text": "Taipei 101",
+          "detail": "508 m",
+          "revealed": false
+        },
+        {
+          "id": "f12",
+          "text": "Wuhan Greenland Center",
+          "detail": "476 m",
+          "revealed": false
+        },
+        {
+          "id": "f13",
+          "text": "Shanghai World Financial Center",
+          "detail": "492 m",
+          "revealed": false
+        },
+        {
+          "id": "f14",
+          "text": "International Commerce Centre",
+          "detail": "484 m",
+          "revealed": false
+        },
+        {
+          "id": "f15",
+          "text": "Central Park Tower",
+          "detail": "472 m",
+          "revealed": false
+        },
+        {
+          "id": "f16",
+          "text": "Lakhta Center",
+          "detail": "462 m",
+          "revealed": false
+        },
+        {
+          "id": "f17",
+          "text": "Vincom Landmark 81",
+          "detail": "461 m",
+          "revealed": false
+        },
+        {
+          "id": "f18",
+          "text": "The Exchange 106",
+          "detail": "454 m",
+          "revealed": false
+        },
+        {
+          "id": "f19",
+          "text": "Changsha IFS Tower T1",
+          "detail": "452 m",
+          "revealed": false
+        },
+        {
+          "id": "f20",
+          "text": "Petronas Towers",
+          "detail": "452 m",
+          "revealed": false
+        },
+        {
+          "id": "f21",
+          "text": "Suzhou IFS",
+          "detail": "450 m",
+          "revealed": false
+        },
+        {
+          "id": "f22",
+          "text": "Zifeng Tower",
+          "detail": "450 m",
+          "revealed": false
+        },
+        {
+          "id": "f23",
+          "text": "Willis Tower (Sears Tower)",
+          "detail": "442 m",
+          "revealed": false
+        },
+        {
+          "id": "f24",
+          "text": "KK100",
+          "detail": "442 m",
+          "revealed": false
+        },
+        {
+          "id": "f25",
+          "text": "Guangzhou International Finance Center",
+          "detail": "439 m",
+          "revealed": false
+        },
+        {
+          "id": "f26",
+          "text": "111 West 57th Street",
+          "detail": "435 m",
+          "revealed": false
+        },
+        {
+          "id": "f27",
+          "text": "OKO Tower",
+          "detail": "354 m",
+          "revealed": false
+        },
+        {
+          "id": "f28",
+          "text": "Canton Tower",
+          "detail": "604 m",
+          "revealed": false
+        },
+        {
+          "id": "f29",
+          "text": "Tokyo Skytree",
+          "detail": "634 m",
+          "revealed": false
+        },
+        {
+          "id": "f30",
+          "text": "CN Tower",
+          "detail": "553 m",
+          "revealed": false
+        }
+      ]
+    }
+  ],
+  "lastUpdatedISO": "2025-10-05T17:54:05.925Z"
+}

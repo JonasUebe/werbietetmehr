@@ -1,0 +1,42 @@
+
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin - Wer bietet mehr</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div id="admin-container">
+        <div id="admin-panel">
+            <div class="col">
+                <h2>Fragen</h2>
+                <div id="questions-list"></div>
+                 <button id="reset-state">Reset</button>
+                 <button id="import-state">Import</button>
+                 <input type="file" id="import-file" class="hidden">
+                 <button id="export-state">Export</button>
+            </div>
+            <div class="col">
+                <h2>Antworten</h2>
+                <div id="answers-panel"></div>
+                <button id="reveal-all">Alle aufdecken</button>
+                <button id="hide-all">Alle verdecken</button>
+            </div>
+            <div class="col">
+                <h2>Teams</h2>
+                <div id="teams-panel"></div>
+                <div id="add-team-form">
+                    <input type="text" id="new-team-name" placeholder="Team Name">
+                    <input type="color" id="new-team-color" value="#FFFF00">
+                    <button id="add-team-button">Team hinzufügen</button>
+                </div>
+            </div>
+        </div>
+        <div id="status-bar">Disconnected</div>
+    </div>
+    <script src="js/ws.js" type="module"></script>
+    <script src="js/admin.js" type="module"></script>
+</body>
+</html>
